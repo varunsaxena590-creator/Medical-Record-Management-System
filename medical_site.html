@@ -1093,6 +1093,7 @@
 // ============================================
 (function init3D() {
   const canvas = document.getElementById('bg-canvas');
+  if (!canvas || !window.THREE) return;
   const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
   renderer.setSize(window.innerWidth, window.innerHeight);
